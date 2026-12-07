@@ -568,6 +568,9 @@ canvas {
 #compForm .card {
   min-height: 320px;
   max-height: calc(100% - 3.6em);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
 }
 #compForm #loginForm,
 #compForm #compMe {
